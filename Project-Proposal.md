@@ -107,5 +107,5 @@ Discord for communication
 
 ### Meetings
  -Every Tuesday
- If a teammmate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
+ If a teammate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
 
