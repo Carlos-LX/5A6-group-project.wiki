@@ -48,8 +48,6 @@ Design and document a proposal for a coherent, consistent application that will 
 
 ### Interface Design
 
-Describe the inspiration for your interface design. Provide detailed mock-ups of the interface, sufficient to identify the aesthetics and key functionality. This section should clearly inform front-end development.
-
 - A mock-up should be given for each key feature.
 - Mockups may be created with computer software or hand-drawn.
 <img src="https://media.discordapp.net/attachments/1164701165850742895/1164738884693921792/Screenshot_2023-10-19_213611.png?ex=65444e9d&is=6531d99d&hm=e68c10ddcec9d9737cfd20cbdd26a8c65dea14c401a007bcffd0e66c87fe9ad4&=&width=334&height=676" alt="Home Screen mockup">
