@@ -58,14 +58,14 @@ Create a development plan for successfully completing the project. The plan must
  - October 30 to November 6: Completion of settings page and startup screen
 
 **November**
-November 7 to November 13: Start of Discovery page and Sign up/Log in
+- November 7 to November 13: Start of Discovery page and Sign up/Log in
 - November 3: Milestone 3a
-November 14 to November 20: Completion of Discovery page and Sign up/Log in
+- November 14 to November 20: Completion of Discovery page and Sign up/Log in
 - November 17: Milestone 3b
  November 21 to 27: Completion of User Library and Selected Book screen
 
 **December**
-November 28 to December 7: Testing and Polishing
+- November 28 to December 7: Testing and Polishing
 - December 1: Milestone 4a
 - December 7: Milestone 4b
 
