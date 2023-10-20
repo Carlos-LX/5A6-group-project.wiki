@@ -57,7 +57,7 @@ Create a development plan for successfully completing the project. The plan must
 
 **October**
  - October 23 to October 29: Completion of Home page and about us page
- - October 30 to November 6: Completion of settings page and startup screen
+ - October 30 to November 6: Completion of Settings and Book page
 
 **November**
 - November 7 to November 13: Start of Discovery page and Sign up/Log in
@@ -86,6 +86,8 @@ Create a development plan for successfully completing the project. The plan must
 **Discovery Page:**
   - Allow users to browse through the catalogue of books with search bar or by genre
   - When a user selects a book, change the screen to selected book
+**Book Page:**
+ - Display the current page of the book
 
 **Selected Book:**
  - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
