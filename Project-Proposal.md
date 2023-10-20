@@ -51,61 +51,61 @@ The goal of this design section is to be as comprehensive as possible in specify
 Create a development plan for successfully completing the project. The plan must include a timeline, a tasking plan and a coordination plan
 
 
-### Timeline
+🚀 Project Timeline 🗓
 
-### October
+**October**
  - October 23 to October 29: Completion of Home page and about us page
  - October 30 to November 6: Completion of settings page and startup screen
 
-### November
+**November**
 November 7 to November 13: Start of Discovery page and Sign up/Log in
 - November 3: Milestone 3a
 November 14 to November 20: Completion of Discovery page and Sign up/Log in
 - November 17: Milestone 3b
  November 21 to 27: Completion of User Library and Selected Book screen
 
-### December
+**December**
 November 28 to December 7: Testing and Polishing
 - December 1: Milestone 4a
 - December 7: Milestone 4b
 
-### Tasking plan
+### 📌 Tasking Plan 📋
 
-User Sign-Up/Login Page:
+**User Sign-Up/Login Page:**
  - Create users database
  - Create user sign up screen
  - Create user login screen
- - Make app only useable if user is logged in
+ - Implement a login requirement to access the app.
 
-User Library:
+**User Library:**
  - Allow users to add a book to their library
  - Create a screen for library with search bar which allows users to browse through their saved books
 
- Discovery page:
+**Discovery Page:**
   - Allow users to browse through the catalogue of books with search bar or by genre
   - When a user selects a book, change the screen to selected book
 
-Selected book:
+**Selected Book:**
  - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
 
-  Startup Screen: (Nice to have)
+**Startup Screen (Nice to Have):**
   - Asks user about book preferences in order to show recommended books
 
-Settings page:
+**Settings Page:**
  -Allows the user to modify their preferences, including theme, font size (possibly), etc.
 
-About us page:
+**About Us Page:**
  - Describes our team and motivations
 
 
 
-### Coordination plan
+### 🤝 Coordination Plan 🤝
 
-### Tools
-Github for coding coordination and version control
-Discord for communication
+**Tools:**
+- **GitHub:** For coding coordination and version control.
+- **Discord:** For communication.
 
-### Meetings
- -Every Tuesday
+#### Meetings
+ - **Regular Team Meetings:** Every Tuesday
  If a teammate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
 
