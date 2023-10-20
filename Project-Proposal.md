@@ -29,10 +29,17 @@ After browsing through the web, we saw a lot of application aimed at meeting and
 
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
 
-- all entries must have a name and title, but optionally an image
-- all users must have a profile indicating their name, age and seating preference
-- all spells must have a type, title and area of effect, but may belong to multiple schools
-- all artist names must be unique; no two items may be placed in the same location
+- All Books must have a title, author(s), a description, genre(s), and a unique identifier (ISBN, internal ID, or similar).
+- All Users must have a unique username, unique email and password. A user could also have an optional profile image, Bio and reading preferences 
+- User must be able to create and manage shareable list of books
+- All user must be able to add and view reviews (if times allow to implement)
+- Users must be able to access a page to login or register with their username, email and password
+- Users should be able to search Books based on Id, name, Author or genre
+- Administrators must be able to add and manage books and Authors
+- Recommendation engines the platform must be able to recommend books to the reader based on their preference
+- The book list should have the following privacy options: public, private or specific users
+- Users should only be able to review book they have read
+- The data of the users, and the books should be encrypted, or be implemented with the latest security feature (if times allow)
 
 Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
 
