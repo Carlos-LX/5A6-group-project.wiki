@@ -37,6 +37,7 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 - Mockups may be created with computer software or hand-drawn.
 <img src="https://media.discordapp.net/attachments/1164701165850742895/1164738884693921792/Screenshot_2023-10-19_213611.png?ex=65444e9d&is=6531d99d&hm=e68c10ddcec9d9737cfd20cbdd26a8c65dea14c401a007bcffd0e66c87fe9ad4&=&width=334&height=676" alt="Home Screen mockup">
 <img src="https://media.discordapp.net/attachments/1164701165850742895/1164741384461357066/Screenshot_2023-10-19_214618.png?ex=654450f1&is=6531dbf1&hm=adc4ab3e59a9f42bf32a640f1d1eabd2285b4e7435ca8a01467049cb23a9a082&=&width=344&height=675" alt="Reading Screen mockup">
+<img src="https://media.discordapp.net/attachments/1164701165850742895/1164751713622835270/Screenshot_2023-10-19_222717.png?ex=65445a90&is=6531e590&hm=55ca3525be0b8ab582f2b1e428b976c372818026d29c38038c5c11d13ec2f029&=&width=338&height=676" alt="Discovery Screen mockup">
 
 ### Application Features
 
