@@ -56,9 +56,7 @@ Describe the features of the application. A feature should be discussed in terms
 
 ### Coding Techniques/technologies: 
 
-The core coding techniques and technologies that will be used should be documented. Document these even if they are largely in line with what we have done in class (i.e., state explicitly that you are using the Jetpack Compose framework). If you are planning to use methods not covered in class, document them in sufficient detail to inform development. Take a look at the [sample compose apps](https://github.com/android/compose-samples/tree/main) we saw in Milestone 1 for inspiration.
-
-The goal of this design section is to be as comprehensive as possible in specifying what you will implement and how. But, you are allowed to adapt things as appropriate as development proceeds. E.g., a technique turns out to be too hard, a 3rd party tool doesn’t meet the need the way you thought it would, you identify a new technique that could add some interesting functionality, etc.
+This project uses the Jetpack Compose framework in order to develop a large part of the features. Composables are used in order to display the different screens. In order to display a book for example, we utilize the Image() composable and customize it in order to fit our needs. We will also be utilizing the navigation component in order to navigate to the different screens that are present within our application.
 
 ## Part C: Project Planning
 
