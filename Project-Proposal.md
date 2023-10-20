@@ -1,7 +1,6 @@
 # Readify
 
-Readify is a new cutting edge social platform aimed at making the user discover new books to read. We inspired our self from Instagram, Facebook, Spotify and Pinterest to give the user a whole new experience. We hope with this that people will stop waste their time on other platform endlessly
-scrolling non-pertinent information.
+Readify is a new cutting-edge social platform aimed at making users discover new books to read. We inspired ourselves from Instagram, Facebook, Spotify and Pinterest to give the user a whole new experience. We hope that people will discover stories and give an accessible way to venture into the world of imagination
 
 ## Part A: Project Requirements
 
@@ -9,11 +8,11 @@ Determine and document the requirements for the business logic of your web appli
 .
 ### Introduction and Motivation
 
-After browsing through the web, we saw a lot of application aimed at meeting and connecting with new people, application aimed at discovering new DIY projects to do, and application aimed at providing videos to entertain yourself. We unfortunately did not find any application aimed at making the user discover new books to read in order to entertain him or expand his knowledge. That's the goal of Readify! A dedicated platform aimed on discovering new books
+After browsing the web, we saw a lot of applications aimed at meeting and connecting with new people, applications aimed at discovering new DIY projects to do, and applications aimed at providing videos to entertain yourself. We, unfortunately, did not find any application aimed at making the user discover new books to read in order to entertain him or expand his knowledge. That's the goal of Readify! A dedicated platform aimed at discovering new books
 
 - what kind of problem are you trying to solve
   * We are trying to provide people a platform to discover books to expand their knowledge or entertain themself
-  * We are trying to stop people from wasting their time binge scrolling on platform such as TikTok or Facebook
+  * We are trying to stop people from wasting their time binge-scrolling on platform such as TikTok or Facebook
 - what kind of capability to you want to provide the user
   * We want to provide the user personalized book recommendations
   * We want the user to be able to create list of book and be able to share it with their friends
@@ -29,15 +28,15 @@ After browsing through the web, we saw a lot of application aimed at meeting and
 
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
 
-- All Books must have a title, author(s), a description, genre(s), and a unique identifier (ISBN, internal ID, or similar).
-- All Users must have a unique username, unique email and password. A user could also have an optional profile image, Bio and reading preferences 
-- User must be able to create and manage shareable list of books
-- All user must be able to add and view reviews (if times allow to implement)
-- Users must be able to access a page to login or register with their username, email and password
-- Users should be able to search Books based on Id, name, Author or genre
+- All Books must have a title, author(s), description, genre(s), and a unique identifier (ISBN, internal ID, or similar).
+- All Users must have a unique username, unique email, and password. A user could also have an optional profile image, Bio and reading preferences 
+- User must be able to create and manage a shareable list of books
+- All users must be able to add and view reviews (if times allow to implement)
+- Users must be able to access a page to log in or register with their username, email, and password
+- Users should be able to search Books based on ID, name, Author, or genre
 - Administrators must be able to add and manage books and Authors
-- Recommendation engines the platform must be able to recommend books to the reader based on their preference
-- The book list should have the following privacy options: public, private or specific users
+- Recommendation engines: the platform must be able to recommend books to the reader based on their preference
+- The book list should have the following privacy options: public, private, or specific users
 - Users should only be able to review book they have read
 - The data of the users, and the books should be encrypted, or be implemented with the latest security feature (if times allow)
 
@@ -60,18 +59,18 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 ### Application Features
 
 **User Sign-Up/Login Page:**
- - Create users database
- - Create user sign up screen
- - Create user login screen
+ - Create user database
+ - Creates a user sign-up screen
+ - Creates a user login screen
  - Implement a login requirement to access the app.
 
 **User Library:**
  - Allow users to add a book to their library
- - Create a screen for library with search bar which allows users to browse through their saved books
+ - Create a screen for the library with a search bar that allows users to browse through their saved books
 
 **Discovery Page:**
-  - Allow users to browse through the catalogue of books with search bar or by genre
-  - When a user selects a book, change the screen to selected book
+  - Allow users to browse through the catalog of books with a search bar or by genre
+  - When a user selects a book, change the screen to the selected book
   - Be able to sort by artist or by genre
 
 **Book Page:**
@@ -81,7 +80,7 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
  - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
 
 **Startup Screen (Nice to Have):**
-  - Asks user about book preferences in order to show recommended books
+  - Asks user about book preferences to show recommended books
 
 **Settings Page:**
  - Allows the user to modify their preferences, including theme, font size (possibly), etc.
