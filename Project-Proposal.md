@@ -35,7 +35,7 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 
 - A mock-up should be given for each key feature.
 - Mockups may be created with computer software or hand-drawn.
-[Home page mockup](https://media.discordapp.net/attachments/1164701165850742895/1164741384461357066/Screenshot_2023-10-19_214618.png?ex=654450f1&is=6531dbf1&hm=adc4ab3e59a9f42bf32a640f1d1eabd2285b4e7435ca8a01467049cb23a9a082&=&width=344&height=675)
+<img src="https://media.discordapp.net/attachments/1164701165850742895/1164741384461357066/Screenshot_2023-10-19_214618.png?ex=654450f1&is=6531dbf1&hm=adc4ab3e59a9f42bf32a640f1d1eabd2285b4e7435ca8a01467049cb23a9a082&=&width=344&height=675" alt="Home page mockup">
 
 ### Application Features
 
