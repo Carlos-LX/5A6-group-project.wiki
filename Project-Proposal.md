@@ -105,7 +105,7 @@ Create a development plan for successfully completing the project. The plan must
 - **GitHub:** For coding coordination and version control.
 - **Discord:** For communication.
 
-#### Meetings
+**Meetings:**
  - **Regular Team Meetings:** Every Tuesday
  If a teammate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
 
