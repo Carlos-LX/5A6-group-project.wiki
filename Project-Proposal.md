@@ -77,7 +77,7 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
   - Asks user about book preferences in order to show recommended books
 
 **Settings Page:**
- -Allows the user to modify their preferences, including theme, font size (possibly), etc.
+ - Allows the user to modify their preferences, including theme, font size (possibly), etc.
 
 **About Us Page:**
  - Describes our team and motivations
