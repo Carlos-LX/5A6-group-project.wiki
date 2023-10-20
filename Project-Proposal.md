@@ -50,30 +50,62 @@ The goal of this design section is to be as comprehensive as possible in specify
 
 Create a development plan for successfully completing the project. The plan must include a timeline, a tasking plan and a coordination plan
 
+
 ### Timeline
 
-Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
+### October
+ - October 23 to October 29: Completion of Home page and about us page
+ - October 30 to November 6: Completion of settings page and startup screen
 
-- Milestone 3a: Nov 3
-- Milestone 3b: Nov 17
-- Milestone 4a: Dec 1
-- Milestone 4b: Dec 7
+### November
+November 7 to November 13: Start of Discovery page and Sign up/Log in
+- November 3: Milestone 3a
+November 14 to November 20: Completion of Discovery page and Sign up/Log in
+- November 17: Milestone 3b
+ November 21 to 27: Completion of User Library and Selected Book screen
 
-Take into account Assignment deadlines from the calendar as well. Note: assignments 2-4 are designed to be complementary with project work — you will be honing skills that you can re-use/adapt for your project naturally throughout the semester.
-        Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts.
-        Take into account the [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
+### December
+November 28 to December 7: Testing and Polishing
+- December 1: Milestone 4a
+- December 7: Milestone 4b
 
 ### Tasking plan
 
-Indicate, as much as possible, all the tasks involved in the project and who those tasks are assigned to. You should break tasks up into subtasks as appropriate. For each task, **create an issue on your GitHub Project that corresponds to that task**. **Each issue should be detailed with a short prose description at least one sentence long**. As much as possible, indicate any dependencies between tasks. 
+User Sign-Up/Login Page:
+ - Create users database
+ - Create user sign up screen
+ - Create user login screen
+ - Make app only useable if user is logged in
 
-Ideally, this section of your proposal can link to a set of issues you have created on GitHub.
+User Library:
+ - Allow users to add a book to their library
+ - Create a screen for library with search bar which allows users to browse through their saved books
 
-All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
+ Discovery page:
+  - Allow users to browse through the catalogue of books with search bar or by genre
+  - When a user selects a book, change the screen to selected book
+
+Selected book:
+ -Show the book cover and the description, number of pages, rating (possibly), genre, etc.
+
+  Startup Screen: (Nice to have)
+  - Asks user about book preferences in order to show recommended books
+
+Settings page:
+ -Allows the user to modify their preferneces, including theme, font size (possibly), etc.
+
+About us page:
+ - Describes our team and motivations
+
+
 
 ### Coordination plan
 
-Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
+### Tools
+Github for coding coordination and version control
+Discord for communication
 
-Note: If the coordination plan does not feel like it will work for you (e.g., teammates want to work on the weekend but you have a part-time job), then this is the time to be up-front and tell them what you can commit to and what you can’t (e.g., willing to stay after class twice a week to meet since you can’t make weekends).
+### Meetings
+ -Every Tuesday
+ If a teammmate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
 
