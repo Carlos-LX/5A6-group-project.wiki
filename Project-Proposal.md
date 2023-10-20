@@ -73,32 +73,34 @@ Create a development plan for successfully completing the project. The plan must
 
 ### 📌 Tasking Plan 📋
 
-**User Sign-Up/Login Page:**
+**User Sign-Up/Login Page:** (Aymeric)
  - Create users database
  - Create user sign up screen
  - Create user login screen
  - Implement a login requirement to access the app.
 
-**User Library:**
+**User Library:** (Carlos)
  - Allow users to add a book to their library
  - Create a screen for library with search bar which allows users to browse through their saved books
 
-**Discovery Page:**
+**Discovery Page:** (Ron)
   - Allow users to browse through the catalogue of books with search bar or by genre
   - When a user selects a book, change the screen to selected book
-**Book Page:**
+  - Be able to sort by artist or by genre
+
+**Book Page:** (Ron)
  - Display the current page of the book
 
-**Selected Book:**
+**Selected Book:** (Carlos)
  - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
 
-**Startup Screen (Nice to Have):**
+**Startup Screen (Nice to Have):** (Aymeric)
   - Asks user about book preferences in order to show recommended books
 
-**Settings Page:**
+**Settings Page:** (Carlos)
  -Allows the user to modify their preferences, including theme, font size (possibly), etc.
 
-**About Us Page:**
+**About Us Page:** (Everyone)
  - Describes our team and motivations
 
 
