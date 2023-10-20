@@ -11,7 +11,7 @@ Determine and document the requirements for the business logic of your web appli
 After browsing the web, we saw a lot of applications aimed at meeting and connecting with new people, applications aimed at discovering new DIY projects to do, and applications aimed at providing videos to entertain yourself. We, unfortunately, did not find any application aimed at making the user discover new books to read in order to entertain him or expand his knowledge. That's the goal of Readify! A dedicated platform aimed at discovering new books
 
 - what kind of problem are you trying to solve
-  * We are trying to provide people a platform to discover books to expand their knowledge or entertain themself
+  * We are trying to provide people a platform to discover books in oder for our user to expand their knowledge or entertain themselves
   * We are trying to stop people from wasting their time binge-scrolling on platform such as TikTok or Facebook
 - what kind of capability to you want to provide the user
   * We want to provide the user personalized book recommendations
