@@ -86,13 +86,13 @@ User Library:
   - When a user selects a book, change the screen to selected book
 
 Selected book:
- -Show the book cover and the description, number of pages, rating (possibly), genre, etc.
+ - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
 
   Startup Screen: (Nice to have)
   - Asks user about book preferences in order to show recommended books
 
 Settings page:
- -Allows the user to modify their preferneces, including theme, font size (possibly), etc.
+ -Allows the user to modify their preferences, including theme, font size (possibly), etc.
 
 About us page:
  - Describes our team and motivations
