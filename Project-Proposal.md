@@ -52,7 +52,35 @@ Describe the inspiration for your interface design. Provide detailed mock-ups of
 
 ### Application Features
 
-Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
+**User Sign-Up/Login Page:**
+ - Create users database
+ - Create user sign up screen
+ - Create user login screen
+ - Implement a login requirement to access the app.
+
+**User Library:**
+ - Allow users to add a book to their library
+ - Create a screen for library with search bar which allows users to browse through their saved books
+
+**Discovery Page:**
+  - Allow users to browse through the catalogue of books with search bar or by genre
+  - When a user selects a book, change the screen to selected book
+  - Be able to sort by artist or by genre
+
+**Book Page:**
+ - Display the current page of the book
+
+**Selected Book:**
+ - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
+
+**Startup Screen (Nice to Have):**
+  - Asks user about book preferences in order to show recommended books
+
+**Settings Page:**
+ -Allows the user to modify their preferences, including theme, font size (possibly), etc.
+
+**About Us Page:**
+ - Describes our team and motivations
 
 ### Coding Techniques/technologies: 
 
@@ -83,35 +111,21 @@ Create a development plan for successfully completing the project. The plan must
 
 ### 📌 Tasking Plan 📋
 
-**User Sign-Up/Login Page:** (Aymeric)
- - Create users database
- - Create user sign up screen
- - Create user login screen
- - Implement a login requirement to access the app.
+**User Sign-Up/Login Page** (Aymeric)
 
-**User Library:** (Carlos)
- - Allow users to add a book to their library
- - Create a screen for library with search bar which allows users to browse through their saved books
+**User Library** (Carlos)
 
-**Discovery Page:** (Ron)
-  - Allow users to browse through the catalogue of books with search bar or by genre
-  - When a user selects a book, change the screen to selected book
-  - Be able to sort by artist or by genre
+**Discovery Page** (Ron)
 
-**Book Page:** (Ron)
- - Display the current page of the book
+**Book Page** (Ron)
 
-**Selected Book:** (Carlos)
- - Show the book cover and the description, number of pages, rating (possibly), genre, etc.
+**Selected Book** (Carlos)
 
-**Startup Screen (Nice to Have):** (Aymeric)
-  - Asks user about book preferences in order to show recommended books
+**Startup Screen** (Aymeric)
 
-**Settings Page:** (Carlos)
- -Allows the user to modify their preferences, including theme, font size (possibly), etc.
+**Settings Page** (Carlos)
 
-**About Us Page:** (Everyone)
- - Describes our team and motivations
+**About Us Page** (Everyone)
 
 
 
@@ -124,7 +138,4 @@ Create a development plan for successfully completing the project. The plan must
 **Meetings:**
  - **Regular Team Meetings:** Every Tuesday
  If a teammate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
-
-
-I love Barlos
 
