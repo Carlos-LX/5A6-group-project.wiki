@@ -1,18 +1,29 @@
-# Project Name
+# Readify
 
-Use the following wiki as a *template* for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
+Readify is a new cutting edge social platform aimed at making the user discover new books to read. We inspired our self from Instagram, Facebook, Spotify and Pinterest to give the user a whole new experience. We hope with this that people will stop waste their time on other platform endlessly
+scrolling non-pertinent information.
 
 ## Part A: Project Requirements
 
 Determine and document the requirements for the business logic of your web application for the group project.
-
+.
 ### Introduction and Motivation
 
-Give the motivations for your project — what inspired it and what you hope to achieve. This should be in-line with the README you created in the previous part of the milestone.
+After browsing through the web, we saw a lot of application aimed at meeting and connecting with new people, application aimed at discovering new DIY projects to do, and application aimed at providing videos to entertain yourself. We unfortunately did not find any application aimed at making the user discover new books to read in order to entertain him or expand his knowledge. That's the goal of Readify! A dedicated platform aimed on discovering new books
 
 - what kind of problem are you trying to solve
+  * We are trying to provide people a platform to discover books to expand their knowledge or entertain themself
+  * We are trying to stop people from wasting their time binge scrolling on platform such as TikTok or Facebook
 - what kind of capability to you want to provide the user
+  * We want to provide the user personalized book recommendations
+  * We want the user to be able to create list of book and be able to share it with their friends
+  * We want to provide the user free access to E-Books and audio books
+  * We want to implement reading tracking to allow the user to pickup their reading were they left
+    and have the ability to track things such as reading speed
 - what kind of experience do you want to give the user.
+  * We want a straight froward, easy and intuitive UI
+  * We want to give the user an Engaging and Interactive Experience
+  * We want to provide users access to multiple book format
 
 ### Business Logic Requirements
 
@@ -115,4 +126,7 @@ Create a development plan for successfully completing the project. The plan must
 **Meetings:**
  - **Regular Team Meetings:** Every Tuesday
  If a teammate cannot make it to a meeting then the meeting will be postponed for a day on the weekend or during a common break.
+
+
+I love Barlos
 
