@@ -13,20 +13,30 @@ After you launch the application, you will be greeted by our startup screen, whi
 
 
 
-
+### About us page
 <img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/5f8cba17-065b-44d8-bef1-c614d7de7e3a" alt="drawing" width="200"/>
 
 Clicking on the sign in button will take you to the following page, which will allow you to either sign into an existing account, or create a new account.
-
+###Sign in/Sign up page
 <img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/78c7c689-f15a-43c9-a130-8d6bbd547448" alt="drawing" width="200"/>
 <img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/73f2e376-1c95-4d82-b924-fbcf0f759897" alt="drawing" width="200"/>
 
+### Favorites
 You will then be brought to the favorites screen, which is a collection of the books that have been added to your library, you can tap one of the book cards in order to check out the summary, delete a book from your favorites or check out the details of the book. The details include the cover, title, author, a brief summary and reviews.
 
 <img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/706138ea-f60b-42fa-8d03-57b56410af18" alt="drawing" width="200"/>
 
 
-You can also change the theme in the settings page.
+### Library
+This screen allows you to discover books and check out the details for whichever book you choose. You can also add a book to favorites or leave a review with this page.
+
+<img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/5d69fd8d-4756-46ae-9817-f94c08e49d21" alt="drawing" width="200"/>
+
+###Settings
+This page allows you to change the theme of the application
+<img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/1e20aa47-0b31-4ff9-a13e-814ecbc1d82d" alt="drawing" width="200"/> <img src="https://github.com/Carlos-LX/5A6-group-project/assets/98485090/d90ab706-51b0-465d-a288-5a5dcea0bc4f
+" alt="drawing" width="200"/>
+
 
 
 ### About user accounts:
